@@ -5,7 +5,31 @@
 <title>Telejazz Media Company | Secure Software </title>
              
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Style to set element float
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @page {
+      margin: 20mm;
+      @bottom-center {
+        content: "Pagina " counter(page) " van " counter(pages);
+        font-family: sans-serif;
+        font-size: 12px;
+      }
+    }
+    .page-break {
+      page-break-after: always;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-break"><h1>Pagina 1</h1><p>Inhoud van de eerste pagina.</p></div>
+  <div><h1>Pagina 2</h1><p>Inhoud van de tweede pagina.</p></div>
+</body>
+</html>
+
+  <!-- Style to set element float
         to center -->
         <style>
             .Center {
