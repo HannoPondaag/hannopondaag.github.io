@@ -436,7 +436,7 @@ Views: <img src="https://hitwebcounter.com/counter/counter.php?page=11055731&amp
      <iframe src="https://free.timeanddate.com/clock/i8pq23th/n1302/tt0/tm1/ta1/tb4" frameborder="0" width="163" height="35"></iframe>
 <p> 
     -->  
-<script type="React/babel" src="Footer.jsx"></script>
+
 </body>
 <footer>              
         <marquee scrollamount="4" scrolldelay="80" style= "font-family: Verdana;
@@ -448,8 +448,20 @@ Endless and Ultimate Fun puzzling and playing for young and old.  The internet G
          Hanno Pondaag is an official Microsoft Partner. hannopondaag@gmail.com for all your questions and comments ! Please Donate with PayPal: https://paypal.me/HPondaag and/or paypal.me/telejazz . https://hannopondaag.github.io : supporter of charities like WWF, Unicef, WFP World Food Program of the United Nations, de Hartstichting, Hersenstichting, the Vrienden van de Olifant: olifanten.org and Foodwatch ! 
  </marquee>
         <br><br><br><br><br>
-  <div id="root"></div>
-  <script type="module" src="Footer.jsx"></script>
+
+  <style>
+    @page {
+      margin: 20mm;
+      @bottom-center {
+        content: "Pagina " counter(page) " van " counter(pages);
+        font-family: sans-serif;
+        font-size: 12px;
+      }
+    }
+    .page-break {
+      page-break-after: always;
+    }
+  </style>
     
 </footer>                
 </center>
@@ -461,4 +473,4 @@ Endless and Ultimate Fun puzzling and playing for young and old.  The internet G
 <div id="coFrameDiv" style="height:auto;display:none;"><iframe id="coToolbarFrame" src="./Telejazz Home_files/placeholder.html" style="height: auto; width: 100%; display: none;"></iframe></div></html>
                   </font></center>
         <div onload="checkCookie()"></div>
-</body>
+
